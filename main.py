@@ -3,7 +3,6 @@
 
 print("Finance and Energy Data Processor")
 
-# Stock Data
 stocks = ["Tata", "Reliance", "Infosys", "HDFC"]
 
 print("\nStock Analysis")
